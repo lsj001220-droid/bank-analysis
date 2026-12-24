@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T09:50:34Z",
+  "updated": "2026-12-24T17:00:42Z",
   "count": 75,
   "articles": [
     {
@@ -75,22 +75,139 @@
       "cls": "mk"
     },
     {
-      "title": "‘주가 누르기’ 방지 박차…저PBR 기업, 주가 올리고 배당 늘릴까",
-      "link": "https://www.mk.co.kr/news/stock/12241296",
-      "desc": "상장사 절반 PBR 0.8배 미만…1330곳 개정법 시행에 주가 부양·배당 확대 기대 업종 분류·적용 제외 요건 등 시행령 관건정부가 대주주의 상속·증여세 절감을 위한 인위적인 주..",
-      "pub": "Wed, 23 Dec 2026 15:49:24 +09:00",
+      "title": "국민연금, 상승장때 늘린 국내주식 한도 다시 낮춰",
+      "link": "https://www.mk.co.kr/news/stock/12242674",
+      "desc": "국민연금이 지난 5월 일시적으로 높였던 국내주식 보유 상한을 다시 낮춘다. 하반기 코스피가 급락하자 국내주식 비중이 줄어들었고, 대량 매도의 압력이 자연스레 사라져서다.\n한때 '기..",
+      "pub": "Thu, 24 Dec 2026 22:59:47 +09:00",
       "src": "mk",
       "srcName": "매일경제",
       "cls": "mk"
     },
     {
-      "title": "“일찍 넣고 꾸준히 굴려라”…신한투자증권, 연금투자 십계명 공개",
-      "link": "https://www.mk.co.kr/news/stock/12241278",
-      "desc": "똑같이 퇴직연금에 가입했어도 어떻게 운용하느냐에 따라 수익률이 39배까지 벌어지는 것으로 나타났다. 연금 계좌에 돈을 넣는 것만큼이나 운용과 관리가 중요하다는 얘기다. 신한투자증권..",
-      "pub": "Wed, 23 Dec 2026 15:27:34 +09:00",
+      "title": "'케데헌'으로 돈 버는 법 알아낸 넷플릭스…디즈니식 돈벌이 나섰다",
+      "link": "https://www.hankyung.com/article/202612241630i",
+      "desc": "",
+      "pub": "Thu, 24 Dec 2026 22:45:18 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "급등장때 빗장 풀었던 국민연금…하락장 길어지자 투자한도 축소",
+      "link": "https://www.hankyung.com/article/2026122416391",
+      "desc": "",
+      "pub": "Thu, 24 Dec 2026 22:37:32 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "'피같은 내 노후자금'…108조 날아간 국민연금 결단 내렸다",
+      "link": "https://www.hankyung.com/article/2026122416421",
+      "desc": "",
+      "pub": "Thu, 24 Dec 2026 22:36:54 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "\"월 100만원도 못 번다\"…사장님 4명 중 3명 눈물",
+      "link": "https://www.hankyung.com/article/2026122416297",
+      "desc": "",
+      "pub": "Thu, 24 Dec 2026 22:35:46 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "[인사] 우리금융그룹",
+      "link": "https://www.yna.co.kr/view/AKR20261224172000002",
+      "desc": "[우리금융지주]",
+      "pub": "Thu, 24 Dec 2026 21:03:03 +0900",
+      "src": "yna",
+      "srcName": "연합뉴스",
+      "cls": "yna"
+    },
+    {
+      "title": "44% 추락한 엔비디아에 남은 비장의 카드…400조 자사주 매입 가능",
+      "link": "https://www.hankyung.com/article/202612241570i",
+      "desc": "",
+      "pub": "Thu, 24 Dec 2026 20:55:28 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "국가자격시험 AI부정 검증대상 8천901명 추려…\"의심단계 아냐\"",
+      "link": "https://www.yna.co.kr/view/AKR20261224170600530",
+      "desc": "(서울=연합뉴스) 옥성구 기자 = 정부가 국가자격시험에서 인공지능(AI)을 활용한 부정행위가 있었는지 전수조사하는 가운데 본격적인 검증 대상 8...",
+      "pub": "Thu, 24 Dec 2026 20:44:22 +0900",
+      "src": "yna",
+      "srcName": "연합뉴스",
+      "cls": "yna"
+    },
+    {
+      "title": "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹",
+      "link": "https://www.yna.co.kr/view/AKR20261224170700002",
+      "desc": "(서울=연합뉴스) 배영경 기자 = 서울대학교병원이 카드결제 서비스를 위탁 운용한 외부 업체가 해킹되면서 환자 개인정보가 일부 유출된 것으로 나타...",
+      "pub": "Thu, 24 Dec 2026 20:15:55 +0900",
+      "src": "yna",
+      "srcName": "연합뉴스",
+      "cls": "yna"
+    },
+    {
+      "title": "몇 달 걸리던 해킹이 단 3시간에…AI가 키운 사이버범죄 공포",
+      "link": "https://www.hankyung.com/article/202612241528i",
+      "desc": "",
+      "pub": "Thu, 24 Dec 2026 19:51:41 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "금융위 금융정책국장에 '막내' 이동훈 발탁…성과중심 인사(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261224142951002",
+      "desc": "(서울=연합뉴스) 배영경 기자 = 금융위원회는 24일 신임 금융정책국장으로 이동훈 대변인을 임명했다고 밝혔다.",
+      "pub": "Thu, 24 Dec 2026 19:40:35 +0900",
+      "src": "yna",
+      "srcName": "연합뉴스",
+      "cls": "yna"
+    },
+    {
+      "title": "“K바이오? 제가 잘한겁니다만”…삼성에피스 나홀로 급등한 이유",
+      "link": "https://www.mk.co.kr/news/it/12242612",
+      "desc": "美 바이오시밀러 규제완화 훈풍 최근 일주일간 주가 16% 급등 시총 10조원대 복귀, 순위 껑충 제약· 바이오株 부진속 돋보여미국 의회가 바이오시밀러(바이오의약품 복제약)의 개발과..",
+      "pub": "Thu, 24 Dec 2026 19:30:46 +09:00",
       "src": "mk",
       "srcName": "매일경제",
       "cls": "mk"
+    },
+    {
+      "title": "농협·수협 등 지방 이전 공동 대응…예보도 반발(종합2보)",
+      "link": "https://www.yna.co.kr/view/AKR20261224081152002",
+      "desc": "(서울=연합뉴스) 강류나 기자 = 정부의 제2차 공공기관 지방 이전 계획에 포함된 농협·수협·산림조합·새마을금고 등 4개 협동조합 중앙회 노동조...",
+      "pub": "Thu, 24 Dec 2026 19:29:21 +0900",
+      "src": "yna",
+      "srcName": "연합뉴스",
+      "cls": "yna"
+    },
+    {
+      "title": "'갑질' 이해욱 DL 회장, 이사회서 사과…노조, 경찰 고소 예정(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261224115251003",
+      "desc": "(서울=연합뉴스) 오예진 기자 = 직원 심야 소집으로 &apos;갑질&apos; 논란을 일으킨 이해욱 DL그룹 회장이 25일 만에 이사회에서 사과했다.",
+      "pub": "Thu, 24 Dec 2026 19:15:56 +0900",
+      "src": "yna",
+      "srcName": "연합뉴스",
+      "cls": "yna"
+    },
+    {
+      "title": "관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전",
+      "link": "https://www.hankyung.com/article/202612241514i",
+      "desc": "",
+      "pub": "Thu, 24 Dec 2026 19:13:02 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
     },
     {
       "title": "[인사] KB국민카드·KB신용정보",
@@ -120,7 +237,7 @@
       "cls": "hankyung"
     },
     {
-      "title": "SK하이닉스, 강남 호텔 부지 샀다",
+      "title": "SK하이닉스, 강남 신사옥 부지 샀다",
       "link": "https://www.hankyung.com/article/2026122414291",
       "desc": "",
       "pub": "Thu, 24 Dec 2026 18:13:23 +0900",
@@ -192,7 +309,7 @@
       "cls": "yna"
     },
     {
-      "title": "배달앱 이용자 10명 중 7명 \"배달비에 주문 포기·변경 경험\"",
+      "title": "배달비에 주문 포기·변경 68%…수수료 상한제에 매출 감소 우려도",
       "link": "https://www.hankyung.com/article/202612241432i",
       "desc": "",
       "pub": "Thu, 24 Dec 2026 17:59:32 +0900",
@@ -210,6 +327,15 @@
       "cls": "hankyung"
     },
     {
+      "title": "CES 2027이 찍은 로봇·자율주행 [한경 프리미엄9 TODAY]",
+      "link": "https://www.hankyung.com/article/2026122413461",
+      "desc": "",
+      "pub": "Thu, 24 Dec 2026 17:57:43 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
       "title": "[인사] 농협중앙회·NH농협은행·농협경제지주 충북본부",
       "link": "https://www.yna.co.kr/view/AKR20261224158600064",
       "desc": "◇ M급 승진",
@@ -219,7 +345,7 @@
       "cls": "yna"
     },
     {
-      "title": "韓 과학기술 이끌 17人…'국가과학자' 14년 만 부활",
+      "title": "韓 과학기술 이끌 17人…'국가과학자' 14년만에 부활",
       "link": "https://www.hankyung.com/article/2026122413961",
       "desc": "",
       "pub": "Thu, 24 Dec 2026 17:51:37 +0900",
@@ -228,7 +354,7 @@
       "cls": "hankyung"
     },
     {
-      "title": "SK그룹, 이웃사랑 성금 400억원 기탁",
+      "title": "SK그룹, 이웃사랑 성금 400억 기탁",
       "link": "https://www.hankyung.com/article/2026122414081",
       "desc": "",
       "pub": "Thu, 24 Dec 2026 17:50:37 +0900",
@@ -318,7 +444,7 @@
       "cls": "hankyung"
     },
     {
-      "title": "코스피, 외국인 수급 동조화 '역대 최고'",
+      "title": "주가 뛰는 날엔 어김없이 등장…개미들 애타게 만드는 손님",
       "link": "https://www.hankyung.com/article/2026122413121",
       "desc": "",
       "pub": "Thu, 24 Dec 2026 17:37:50 +0900",
@@ -345,7 +471,7 @@
       "cls": "hankyung"
     },
     {
-      "title": "미래대응기금 증시 유입 효과?…기관, 삼전닉스 1.5조 쓸어담아",
+      "title": "삼성전자만 8000억 쓸어담았다…증권가 주목한 '큰손' 정체",
       "link": "https://www.hankyung.com/article/2026122413131",
       "desc": "",
       "pub": "Thu, 24 Dec 2026 17:36:49 +0900",
@@ -363,49 +489,22 @@
       "cls": "hankyung"
     },
     {
-      "title": "'수출 부자' 중국도 노후 준비는 낙제점",
-      "link": "https://www.hankyung.com/article/2026122413221",
-      "desc": "",
-      "pub": "Thu, 24 Dec 2026 17:35:33 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "KB·삼성·한화·유진 '토큰증권 맞손'",
+      "link": "https://www.mk.co.kr/news/stock/12242491",
+      "desc": "내년 2월 토큰증권 제도 시행을 앞두고 국내 증권사 4곳이 블록체인 인프라스트럭처를 공유하고 투자상품 교차 판매를 추진한다.\nKB증권은 지난 23일 서울 여의도 본사에서 삼성증권,..",
+      "pub": "Thu, 24 Dec 2026 17:35:12 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "스팩 상장 4년새 반토막…\"합병 성공해도 주가 부진\"",
-      "link": "https://www.hankyung.com/article/2026122413141",
-      "desc": "",
-      "pub": "Thu, 24 Dec 2026 17:34:39 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "올해 이자로만 7조?…은행도 울고 갈 삼성의 재테크 실력",
-      "link": "https://www.hankyung.com/article/2026122412951",
-      "desc": "",
-      "pub": "Thu, 24 Dec 2026 17:33:58 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "AI 생태계 키운다…하이닉스, 13조 출자",
-      "link": "https://www.hankyung.com/article/2026122412971",
-      "desc": "",
-      "pub": "Thu, 24 Dec 2026 17:32:37 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "삼성전자, 레조낙과 맞손…韓·日 차세대 반도체 동맹",
-      "link": "https://www.hankyung.com/article/2026122412861",
-      "desc": "",
-      "pub": "Thu, 24 Dec 2026 17:31:40 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "美 규제 완화 … 훈풍 올라탄 삼성에피스",
+      "link": "https://www.mk.co.kr/news/stock/12242488",
+      "desc": "미국 의회가 바이오시밀러(바이오의약품 복제약)의 개발과 판매 규제를 완화하는 법안을 통과시키면서 삼성에피스홀딩스 주가가 지난 일주일 새 16% 올랐다. 덕분에 삼성에피스홀딩스는 시..",
+      "pub": "Thu, 24 Dec 2026 17:35:11 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
       "title": "올해 자사주 산 상장사 임원, 10명 중 7명이 손실",
@@ -577,105 +676,6 @@
       "src": "yna",
       "srcName": "연합뉴스",
       "cls": "yna"
-    },
-    {
-      "title": "금융 넘어 문화·창업 거점으로…iM뱅크 제2본점 10년",
-      "link": "https://www.yna.co.kr/view/AKR20261224137200053",
-      "desc": "(대구=연합뉴스) 한무선 기자 = iM뱅크 제2본점이 금융 업무 공간을 넘어 지역민을 위한 문화·교류 공간으로 활용되고 있다.",
-      "pub": "Thu, 24 Dec 2026 16:28:23 +0900",
-      "src": "yna",
-      "srcName": "연합뉴스",
-      "cls": "yna"
-    },
-    {
-      "title": "충북도, 중기부 '초기·도약 창업 패키지' 공모 선정",
-      "link": "https://www.yna.co.kr/view/AKR20261224132500064",
-      "desc": "(청주=연합뉴스) 전창해 기자 = 충북도는 중소벤처기업부 주관 &apos;초기창업패키지·창업도약패키지&apos; 공모사업 선정으로 국비 약 212억원을 확보했다고...",
-      "pub": "Thu, 24 Dec 2026 16:27:37 +0900",
-      "src": "yna",
-      "srcName": "연합뉴스",
-      "cls": "yna"
-    },
-    {
-      "title": "농협중앙회 이전 반발 확산…퇴직 임직원·농업계 \"철회하라\"",
-      "link": "https://www.yna.co.kr/view/AKR20261224126300030",
-      "desc": "(서울=연합뉴스) 한주홍 기자 = 정부가 농협중앙회를 전북으로 이전하겠다고 발표하자 농협 퇴직 임직원과 농업계가 잇따라 반대 입장을 밝혔다.",
-      "pub": "Thu, 24 Dec 2026 16:22:17 +0900",
-      "src": "yna",
-      "srcName": "연합뉴스",
-      "cls": "yna"
-    },
-    {
-      "title": "해수부, 저수온 예·경보 '주의' 단계 발령",
-      "link": "https://www.yna.co.kr/view/AKR20261224132100030",
-      "desc": "(서울=연합뉴스) 한주홍 기자 = 해양수산부는 24일 오후 3시를 기해 저수온 재난 예·경보 &apos;주의&apos; 단계를 발령했다고 밝혔다.",
-      "pub": "Thu, 24 Dec 2026 16:20:04 +0900",
-      "src": "yna",
-      "srcName": "연합뉴스",
-      "cls": "yna"
-    },
-    {
-      "title": "[인사] 금융위원회",
-      "link": "https://www.yna.co.kr/view/AKR20261224134800002",
-      "desc": "◇ 고위공무원 전보",
-      "pub": "Thu, 24 Dec 2026 16:17:55 +0900",
-      "src": "yna",
-      "srcName": "연합뉴스",
-      "cls": "yna"
-    },
-    {
-      "title": "韓총리 \"AI 대전환시대엔 지식재산이 경쟁력…인재 양성에 속도\"",
-      "link": "https://www.yna.co.kr/view/AKR20261224134000001",
-      "desc": "(서울=연합뉴스) 최주성 기자 = 정부가 인공지능(AI)을 활용한 발명과 창작과 관련, 학습 데이터 이용 규범과 함께 권리 귀속 기준을 마련하기...",
-      "pub": "Thu, 24 Dec 2026 16:17:26 +0900",
-      "src": "yna",
-      "srcName": "연합뉴스",
-      "cls": "yna"
-    },
-    {
-      "title": "[특징주] 삼전·닉스, 트럼프 반도체 수출통제 제동에 상승 마감(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261224035951008",
-      "desc": "(서울=연합뉴스) 황철환 조현영 기자 = 도널드 트럼프 미국 대통령이 대중 반도체 수출통제 강화법안 서명을 유보한 가운데 삼성전자[005930]...",
-      "pub": "Thu, 24 Dec 2026 16:16:57 +0900",
-      "src": "yna",
-      "srcName": "연합뉴스",
-      "cls": "yna"
-    },
-    {
-      "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 24일)",
-      "link": "https://www.hankyung.com/article/202612241059i",
-      "desc": "",
-      "pub": "Thu, 24 Dec 2026 16:13:43 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "타이거리서치 \"금융권 자산 토큰화…결제·운용 인프라가 관건\"",
-      "link": "https://www.hankyung.com/article/2026122409986",
-      "desc": "",
-      "pub": "Thu, 24 Dec 2026 16:13:28 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "끝없는 보안주 열풍…코스닥 새내기 엔키화이트햇 시총 1조 돌파",
-      "link": "https://www.hankyung.com/article/202612241082i",
-      "desc": "",
-      "pub": "Thu, 24 Dec 2026 16:12:55 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "[마감시황] 성탄절 앞두고…기관 1.5조 순매수에 코스피 0.4% 상승",
-      "link": "https://www.hankyung.com/article/202612241060i",
-      "desc": "",
-      "pub": "Thu, 24 Dec 2026 16:08:19 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
     }
   ]
 }
