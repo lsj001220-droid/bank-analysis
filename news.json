@@ -1,24 +1,51 @@
 {
-  "updated": "2026-12-30T12:35:41Z",
+  "updated": "2026-12-30T20:02:15Z",
   "count": 75,
   "articles": [
     {
-      "title": "구글 AI코드도 털렸다…보안업계가 더 두려워하는 것은?",
-      "link": "https://www.hankyung.com/article/202612302184i",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 20:54:46 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "“누가 쓰러졌어요” 운전대 놓고 달려간 버스 기사들…이틀 연속 출근길 기적",
+      "link": "https://www.mk.co.kr/news/society/12246550",
+      "desc": "승객 쓰러지자 운행 멈추고 심폐소생술 “회사서 매년 받은 교육 덕분” 주변 시민들도 구조 도와출근길 버스에서 의식을 잃고 쓰러진 승객을 버스 기사가 심폐소생술(CPR)로 구하는 일..",
+      "pub": "Wed, 30 Dec 2026 22:41:34 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "엔비디아 잡으려 칩값까지 빌려준다…브로드컴의 21조원 승부",
-      "link": "https://www.hankyung.com/article/202612302147i",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 20:21:56 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "맥쿼리인프라, 잠실 스포츠·MICE 사업에 8천억원 투자 약정",
+      "link": "https://www.yna.co.kr/view/AKR20261230180200008",
+      "desc": "(서울=연합뉴스) 강수지 기자 = 맥쿼리한국인프라투융자회사(맥쿼리인프라)가 잠실 스포츠·MICE 복합공간 조성 민간투자사업에 총 8천억원을 투자...",
+      "pub": "Wed, 30 Dec 2026 22:26:21 +0900",
+      "src": "yna",
+      "srcName": "연합뉴스",
+      "cls": "yna"
+    },
+    {
+      "title": "“몰래라도 제발”…딸 의식 회복 오보에 애끓는 ‘인천 흉기난동’ 피해자 母",
+      "link": "https://www.mk.co.kr/news/society/12246538",
+      "desc": "인천 남동구 흉기 난동 사건으로 중태에 빠진 피해자 나예솔 씨가 의식을 회복했다는 일부 언론 보도는 사실이 아닌 것으로 확인됐다. 나씨의 어머니는 딸이 여전히 의식을 찾지 못한 상..",
+      "pub": "Wed, 30 Dec 2026 22:16:14 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
+    },
+    {
+      "title": "AI 안경 쓰고 공무원 필기시험?…서울시 “앞으론 면접서 걸러드려요”",
+      "link": "https://www.mk.co.kr/news/society/12246499",
+      "desc": "필기 합격자 최대 1.5배로 확대 면접 평가 강화로 직무역량 검증 시험장 내 부정행위 차단도 강화서울시가 공무원 채용시험에서 필기시험 합격 인원을 최종 선발 예정 인원의 최대 1...",
+      "pub": "Wed, 30 Dec 2026 20:56:30 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
+    },
+    {
+      "title": "김어준, 대학생엔 “조희대 탄핵 사유 읽어라”…중고생 집회엔 “기획자 따로 있나”",
+      "link": "https://www.mk.co.kr/news/politics/12246491",
+      "desc": "대학생엔 “국제적 공정에도 관심 가져야” 중고생 집회엔 “기획자·돈 댄 사람 등장” 의혹 제기 10대 정치 밈 확산도 경고방송인 김어준 씨가 조희대 대법원장 탄핵소추에 반대하며 거..",
+      "pub": "Wed, 30 Dec 2026 20:22:34 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
       "title": "초광역특구 사회적 대화 결국 해 넘겨…주 52시간 특례 평행선",
@@ -30,22 +57,31 @@
       "cls": "yna"
     },
     {
-      "title": "한국서 먹던 거랑 다르네?…'메로나'의 비밀 알고 보니 [권용훈의 트렌드워치]",
-      "link": "https://www.hankyung.com/article/202612299525i",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 20:00:04 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "5년째 반성문 쓰는 증권사…센터장도 “참으로 곤혹스러운 증시”",
+      "link": "https://www.mk.co.kr/news/stock/12246468",
+      "desc": "신영證 리서치센터 17명 반성문 반도체쏠림·금리에 전망빗나가 이익 맞히고 주가 흐름 놓치기도신영증권 리서치센터가 30일 연구원 17명의 반성을 담은 보고서 ‘2026년 나의 실수’..",
+      "pub": "Wed, 30 Dec 2026 20:05:17 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "패딩 하나 장만할까 고민했는데…새해 '반가운 소식' [트렌드+]",
-      "link": "https://www.hankyung.com/article/202612301074g",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 20:00:04 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "“주식계좌만 봐도 웃음났는데” 9천피 누린 개미들…결국 피눈물 엔딩",
+      "link": "https://www.mk.co.kr/news/stock/12246463",
+      "desc": "상반기 116% 폭등했던 코스피 고점 대비 반년만에 43% 하락 외국인 순매도 사상최대 232조 사이드카 107회, 금융위기 2배올해 국내 증시는 사상 처음 코스피 9000선을 돌..",
+      "pub": "Wed, 30 Dec 2026 20:02:24 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
+    },
+    {
+      "title": "“1차 때 5만여명 수도권 떠났지만 다시”…서울연구원, 공공기관 이전 한계 지적",
+      "link": "https://www.mk.co.kr/news/politics/12246462",
+      "desc": "1차이전때 기관 153곳 옮겨도 수도권 인구 순유입 4배 증가 전문인력 이탈 등도 고려해야 “국가 전체의 경쟁력 강화를”1차 공공기관 지방이전에도 수도권 인구와 경제력 집중 현상이..",
+      "pub": "Wed, 30 Dec 2026 20:00:02 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
       "title": "쿠쿠홈시스·쿠쿠전자, 내년부터 각자대표 체제 전환",
@@ -57,6 +93,15 @@
       "cls": "yna"
     },
     {
+      "title": "“AI한테까지 갑질 당할순 없잖아요”…콜센터 상담사 보호 지침 봤더니",
+      "link": "https://www.mk.co.kr/news/economy/12246436",
+      "desc": "대리전화 두달새 50배 폭증 장시간·반복통화에 현장 마비 AI라는 사실 숨길땐 상담종료 욕설·반말에도 끊을 수 있어 재난 등 긴급신고는 우선 접수정부가 공공기관에서 인공지능(AI)..",
+      "pub": "Wed, 30 Dec 2026 19:44:59 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
+    },
+    {
       "title": "중앙대, 정시 2천112명 선발…대기업 채용조건 특별전형도 도입",
       "link": "https://www.yna.co.kr/view/AKR20261230173100004",
       "desc": "(서울=연합뉴스) 이민영 기자 = 중앙대학교는 2027학년도 정시모집에서 전체 모집인원의 42.5%인 2천112명을 선발한다고 30일 밝혔다.",
@@ -66,40 +111,31 @@
       "cls": "yna"
     },
     {
-      "title": "방미통위, 유진 'YTN 최대주주' 자격 직권 취소",
-      "link": "https://www.hankyung.com/article/2026123021191",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 19:35:49 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "“태안을 청정에너지 산업 거점으로”…서부발전, 지역상생형 개발 전환 계획 발표",
+      "link": "https://www.mk.co.kr/news/business/12246427",
+      "desc": "2.1GW 재생에너지 설비 확보 연간 400억원 지역 이익공유한국서부발전이 태안을 청정에너지 산업의 새로운 거점으로 육성한다. 서부발전은 지난 29일 충남 태안 본사에서 ‘태안 지..",
+      "pub": "Wed, 30 Dec 2026 19:37:43 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "\"남친이랑 2만원이면 충분해요\"…요즘 2030 꽂힌 데이트 [박수빈의 요즘것들]",
-      "link": "https://www.hankyung.com/article/202612301427H",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 19:30:03 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "프로골퍼들에게 출전권은 곧 ‘직장’…PGA 투어 시드 가치는 얼마? [임정우의 스리퍼트]",
+      "link": "https://www.mk.co.kr/news/world/12246375",
+      "desc": "프로 골퍼들에게 미국프로골프(PGA) 투어 등을 누빌 수 있는 출전권은 직장과 같다. 아무리 뛰어난 실력을 갖고 있더라도 출전권이 없으면 대회에 나갈 수 없기 때문이다. 이러한 이..",
+      "pub": "Wed, 30 Dec 2026 19:07:05 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "SK하이닉스, ASML서 9.3조 DUV 장비 산다",
-      "link": "https://www.hankyung.com/article/2026123021061",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 19:26:25 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "월가 예측 뒤엎고 11년만에 최대폭 오른 美달러…내년에는?",
-      "link": "https://www.hankyung.com/article/202612302092i",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 19:18:33 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "엘앤에프, 800억 투자해 중국 배터리 기업 印尼 법인 지분 40% 취득",
+      "link": "https://www.mk.co.kr/news/business/12246368",
+      "desc": "미국 고객사 공급망 다변화 차원30일 이차전지 소재 전문기업 엘앤에프는 인도네시아 소재 니켈·코발트·망간(NCM) 전구체 생산법인 화능신소재 지분 40%를 5980만 달러(약 79..",
+      "pub": "Wed, 30 Dec 2026 19:03:45 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
       "title": "국토장관 \"최단기 착공모델 적극 활용해 3기 신도시 적기 입주\"",
@@ -111,6 +147,15 @@
       "cls": "yna"
     },
     {
+      "title": "쿠쿠홈시스·쿠쿠전자, 허재영 대표 선임",
+      "link": "https://www.mk.co.kr/news/business/12246364",
+      "desc": "구본학·허재영 각자대표 체제 전환30일 쿠쿠홈시스와 쿠쿠전자는 각각 이사회를 열고 허재영 전무를 대표로 선임했다고 밝혔다. 기존 구본학 대표는 직을 유지하며, 두 회사는 2027년..",
+      "pub": "Wed, 30 Dec 2026 18:45:28 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
+    },
+    {
       "title": "[인사] 농림축산식품부",
       "link": "https://www.yna.co.kr/view/AKR20261230168400030",
       "desc": "◇ 과장급 전보",
@@ -120,85 +165,31 @@
       "cls": "yna"
     },
     {
-      "title": "'커피믹스 아버지' 김재명 동서 명예회장 별세…향년 104세",
-      "link": "https://www.hankyung.com/article/2026123020447",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 18:31:49 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "“K추위 ‘오 마이 갓’”…31일은 영하 5도, 새해 첫날엔 체감온도 영하 20도",
+      "link": "https://www.mk.co.kr/news/society/12246361",
+      "desc": "31일 전국 곳곳 눈·비 수도권 최대 5㎝, 강원 내륙·산지 최대 7㎝ 충청·전라·제주 대설특보 가능성 빙판길·도로 살얼음 주의2026년 마지막 날이자 목요일인 31일에는 전국에 ..",
+      "pub": "Wed, 30 Dec 2026 18:29:41 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "커피믹스로 세계인 입맛 잡은 '커피왕'",
-      "link": "https://www.hankyung.com/article/2026123019191",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 18:26:33 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "“AI 지역인재 양성”…남부발전, 하동군·국립창원대와 맞손",
+      "link": "https://www.mk.co.kr/news/business/12246359",
+      "desc": "지난 10월 업무협약 이어  취업 지원 세부 협력 구체화 대학 수업과 연계한 발전소  현장실습·직무 멘토링 추진한국남부발전이 인공지능(AI) 지역인재 양성에 앞장선다. 남부발전 하..",
+      "pub": "Wed, 30 Dec 2026 18:25:41 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "휠라 인수해 한국 첫 '글로벌 패션기업' 일궈",
-      "link": "https://www.hankyung.com/article/2026123019211",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 18:25:43 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "유튜브 '100만 뷰'…김정관 산업부 장관의 소통법",
-      "link": "https://www.hankyung.com/article/2026123019231",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 18:24:46 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "에쓰오일, 16년째 문화예술 나눔공연",
-      "link": "https://www.hankyung.com/article/2026123019241",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 18:24:17 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "거래 뜸한 11종목, 내년 30분 단위 단일가매매",
-      "link": "https://www.hankyung.com/article/2026123020516",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 18:22:14 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "ETF 순자산 413조원…하루 거래대금은 코스피의 72%",
-      "link": "https://www.hankyung.com/article/2026123020496",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 18:22:05 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "구천피 찍고 오천피 밀린 코스피…병오년 22.9% 올라 G20 1위",
-      "link": "https://www.hankyung.com/article/2026123020486",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 18:21:54 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "[포토] 환호와 탄식이 교차한 2026…'개미의 꿈'은 계속된다",
-      "link": "https://www.hankyung.com/article/2026123020241",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 18:12:35 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "“국민 눈높이에 판단”…이정현, 李 대통령 공소 취소에 즉답 피해",
+      "link": "https://www.mk.co.kr/news/politics/12246355",
+      "desc": "‘공소 취소를 위한 인사’ 지적에 원론적 입장 반복 미래위·특검 수사 결과 따른 지휘 여부엔 “가정적 상황 답변 부적절”이정현 검찰총장 후보자가 이재명 대통령 형사 사건의 공소 취..",
+      "pub": "Wed, 30 Dec 2026 18:12:23 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
       "title": "하나은행 인니지점서 14억 비정상이체…해킹 가능성",
@@ -219,6 +210,15 @@
       "cls": "yna"
     },
     {
+      "title": "‘감사원 지적’ 후에도 대법관 격려금 지급?…탄핵소추단 “2억 추가 확인”",
+      "link": "https://www.mk.co.kr/news/society/12246354",
+      "desc": "국회 조희대 대법원장 탄핵소추단은 30일 감사원의 대법원 정기감사 결과 발표 이후에도 2억원 가량 격려금이 지급됐다고 주장했다. 탄핵소추단은 조 대법원장 취임 이후 지급된 격려금 ..",
+      "pub": "Wed, 30 Dec 2026 18:06:11 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
+    },
+    {
       "title": "공소청, '부당 유상증자 의혹' 최윤범 고려아연 회장 불기소",
       "link": "https://www.yna.co.kr/view/AKR20261230165500004",
       "desc": "(서울=연합뉴스) 김채린 기자 = 경영권 분쟁 과정에서 유상증자 계획을 은폐했다는 의혹을 받은 최윤범 고려아연 회장이 불기소 처분을 받았다.",
@@ -228,13 +228,13 @@
       "cls": "yna"
     },
     {
-      "title": "[단독] 보스턴다이내믹스, 1조 유상증자 추진",
-      "link": "https://www.hankyung.com/article/2026123019101",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 18:00:15 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "K반도체도 5년뒤 중국에 잡힌다…기술분야 10개중 9개 뒤처져 [2027 신년기획]",
+      "link": "https://www.mk.co.kr/news/business/12246353",
+      "desc": "매경 150개 기업 기술조사 5년뒤 반도체도 中이 추월 5개社중 韓 우위 예상 1곳중국의 거센 기술 추격에 한국이 글로벌 1위를 수성 중인 반도체 분야에서의 우위가 빠르게 흔들리고..",
+      "pub": "Wed, 30 Dec 2026 18:02:52 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
       "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
@@ -246,130 +246,157 @@
       "cls": "yna"
     },
     {
-      "title": "올해도 힘들었는데 내년은 더하다…한국 기업들 '초긴장'",
-      "link": "https://www.hankyung.com/article/2026123019091",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:59:20 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "삼양그룹, 반도체·바이오 소재 키워 화학사업 체질 바꾼다",
+      "link": "https://www.mk.co.kr/news/business/12246352",
+      "desc": "삼양엔씨켐 2026년 3분기 매출 26.2% 증가 차세대 반도체 유리기판 PR 소재 개발 추진 바이오 소재 선박·의료 등 적용 분야 확대 프리미엄 이온교환수지 매출 비중 60% 수..",
+      "pub": "Wed, 30 Dec 2026 17:59:36 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "하이브리드카 놓친 '美 빅3'…韓·日에 안방서 첫 역전 당해",
-      "link": "https://www.hankyung.com/article/2026123019061",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:58:43 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "씽크풀, 키움 영웅문S# 무료 ‘AI 투자 챗봇’ 개편…주식부터 펀드·채권까지 한 창에서",
+      "link": "https://www.mk.co.kr/news/stock/12246351",
+      "desc": "주식과 금융상품으로 나뉘어 있던 채팅창 하나로 통합…영웅문S# 이용자면 누구나 무료 상품명을 몰라도 목적과 기간만 말하면 ETF, 펀드, 채권, RP, ELS 안내 특징 종목과 시..",
+      "pub": "Wed, 30 Dec 2026 17:57:09 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "'AI 직원'에 사번까지 준 동원",
-      "link": "https://www.hankyung.com/article/2026123019071",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:58:17 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "“중학생도 하이닉스 얘기했는데”…반성문 쓴 증권사",
+      "link": "https://www.mk.co.kr/news/economy/12246350",
+      "desc": "신영증권, ‘나의 실수’ 보고서 삼성전자 분기 100조원 예측 못해 수급 과열 신호 놓쳤다는 고백도신영증권이 올해 투자 판단을 되돌아보는 ‘반성문’을 내놨다. 코스피가 9000선을..",
+      "pub": "Wed, 30 Dec 2026 17:51:58 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "포스코 차기 회장 33명 도전장",
-      "link": "https://www.hankyung.com/article/2026123019131",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:57:43 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "‘이재명 아들 허위글’ 이수정 경기대 교수 31일자 해임",
+      "link": "https://www.mk.co.kr/news/business/12246347",
+      "desc": "품위 손상 통보받아 2심서 벌금 300만원 소명 기회 부족 주장이재명 대통령의 두 아들이 병역을 면제받았다는 허위 게시물을 올린 이수정 경기대 범죄심리학과 교수가 해임 처분을 받았..",
+      "pub": "Wed, 30 Dec 2026 17:50:51 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "HL그룹 회장 장·차녀 전무 승진",
-      "link": "https://www.hankyung.com/article/2026123019121",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:57:25 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "주가 2.7배 뛰자 보너스 1.3억 쏜다 … 한미반도체의 화끈한 성과공유",
+      "link": "https://www.mk.co.kr/news/business/12246348",
+      "desc": "HBM용 TC 본더 전세계 1위 733억원 자사주 전격 지급 12월31일 주식 계좌에 입고 곽동신 회장 “임직원 노력 덕”한미반도체가 임직원에게 총 733억원(12월 29일 종가 ..",
+      "pub": "Wed, 30 Dec 2026 17:50:51 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "삼성SDI, 북미 두 번째 단독 생산거점 마련",
-      "link": "https://www.hankyung.com/article/2026123019051",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:57:13 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "[2027 신년기획] 정부지원 업고 물량 공세 … 中 기술 쓰나미에 韓 제조업 '벼랑끝'",
+      "link": "https://www.mk.co.kr/news/economy/12246346",
+      "desc": "국내 스마트폰 기판을 제작하는 A사는 최근 중국 업체 추격에 밤잠을 설친다. 고사양 스마트폰용 기판은 좁은 면적에 가느다란 회로를 촘촘하게 넣는 미세 배선 공정이 핵심인데, 기술력..",
+      "pub": "Wed, 30 Dec 2026 17:48:41 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "HD현대重 노사, 업계 첫 '산업전환 특별협약'",
-      "link": "https://www.hankyung.com/article/2026123019081",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:56:44 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "[2027 신년기획] 美日 앞다퉈 첨단산업 지원 … 韓 최우선 과제는 '세액공제'",
+      "link": "https://www.mk.co.kr/news/economy/12246345",
+      "desc": "미국과 일본이 세액공제와 재정 지원을 앞세워 첨단산업 투자를 끌어들이는 가운데 국내 기업들은 기술 경쟁력을 높이기 위한 정부의 특단의 대책이 시급해졌다고 입을 모았다. 가장 우선적..",
+      "pub": "Wed, 30 Dec 2026 17:48:40 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "정부는 쿠팡 옥죄는데…\"땅값 69억 내줄게\" 지방서 러브콜",
-      "link": "https://www.hankyung.com/article/2026123018821",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:56:16 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "[2027 신년기획] R&D 투자 늘려도 모자랄 판에 기업 65% \"예산 줄이거나 유지\"",
+      "link": "https://www.mk.co.kr/news/business/12246344",
+      "desc": "\"지금처럼 급격한 산업 전환기에는 연구개발(R&D)을 대폭 늘려도 살아남을까 말까 한데 경영난으로 R&D에 투자할 여력이 없습니다.\"(대기업 고위 임원 A씨)\n중국의 기술 추격이 ..",
+      "pub": "Wed, 30 Dec 2026 17:48:40 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "美는 빅딜로 판 키우는데…韓은 시작부터 '독과점 잣대'로 제동",
-      "link": "https://www.hankyung.com/article/2026123019031",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:51:48 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "AI비서가 같은 민원전화 3번 걸면 끊는다",
+      "link": "https://www.mk.co.kr/news/economy/12246342",
+      "desc": "정부가 공공기관에서 인공지능(AI) 비서를 상대하는 민원 상담사들을 보호하기 위해 첫 정부 지침을 내놨다. 앞으로 공공기관 콜센터 상담사는 AI 비서가 같은 민원으로 전화를 걸면 ..",
+      "pub": "Wed, 30 Dec 2026 17:48:34 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "혁신 싹부터 자른 공정위…20조 빅딜 무산",
-      "link": "https://www.hankyung.com/article/2026123019311",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:51:29 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "코로나급 내수 절벽 … 소매판매 6년4개월 만에 최저",
+      "link": "https://www.mk.co.kr/news/economy/12246340",
+      "desc": "반도체 호황에도 지난달 소매판매가 6년4개월 만에 최저 수준으로 떨어졌다. 내구재, 준내구재, 비내구재 등 모든 상품군의 판매가 코로나19 확산 초기 이후 처음으로 두 달 연속 동..",
+      "pub": "Wed, 30 Dec 2026 17:48:33 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "'살 빼고 싶으면 한국서 사세요'…애타게 기다리던 소식 떴다",
-      "link": "https://www.hankyung.com/article/2026123019351",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:48:57 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "1조넘는 빅딜 19건 … M&A 최대",
+      "link": "https://www.mk.co.kr/news/stock/12246304",
+      "desc": "올해 국내 기업 인수·합병(M&A) 시장이 삼성발 잇단 빅딜 성사에 80조원을 넘어서며 역대 최대 규모를 기록했다. 코로나19 여파에 따른 초저금리로 유동성이 넘쳐나던 2021년을..",
+      "pub": "Wed, 30 Dec 2026 17:43:51 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "조원태 \"아시아나 인수, 항공 생태계 복원 위한 결단…돌아가도 같은 결정\"",
-      "link": "https://www.hankyung.com/article/202612301922i",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:45:09 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "한투證, 6년만에 주식발행 1위 탈환 … 채권은 KB證 14년째 수성",
+      "link": "https://www.mk.co.kr/news/stock/12246305",
+      "desc": "한국투자증권이 올해 주식발행시장(ECM)에서 6년 만에 1위 자리를 탈환했다. 채권발행시장(DCM)에서는 회사채(여신전문채권·자산유동화증권 포함) 발행시장의 전통 강자인 KB증권이..",
+      "pub": "Wed, 30 Dec 2026 17:43:51 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "여의도 큰손들이 사들인 바이오주 [한경 프리미엄9 TODAY]",
-      "link": "https://www.hankyung.com/article/2026123019391",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:43:44 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "JP모건, M&A 재무자문 '왕좌'… 회계 삼일, 법률 김앤장 1위",
+      "link": "https://www.mk.co.kr/news/stock/12246303",
+      "desc": "올해 인수·합병(M&A) 자문 시장에선 외국계 투자은행(IB)의 활약이 두드러졌다. 국내 대기업의 해외 기업 인수가 잇따르면서 전 세계 네트워크와 국제 거래 경험을 갖춘 외국계 I..",
+      "pub": "Wed, 30 Dec 2026 17:43:50 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "하루 만에 30% 가까이 폭등…내년 기대감 터진 '이 종목'",
-      "link": "https://www.hankyung.com/article/2026123018671",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:43:26 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "\"그런 이익 낼줄\" \"그게 고점이었네\" … 신영증권, 5년째 연말 반성문 냈다",
+      "link": "https://www.mk.co.kr/news/stock/12246301",
+      "desc": "신영증권 리서치센터가 30일 연구원 17명의 반성을 담은 보고서 '2026년 나의 실수'를 펴냈다. 신영증권의 이 같은 '자아성찰'은 올해로 다섯 번째다.\n올해 코스피는 연초 대비..",
+      "pub": "Wed, 30 Dec 2026 17:42:39 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
+    },
+    {
+      "title": "한여름밤 꿈처럼 멀어진 9천피 … 외국인, 232조원 던지고 대탈출",
+      "link": "https://www.mk.co.kr/news/stock/12246298",
+      "desc": "올해 국내 증시는 사상 처음 코스피 9000선을 돌파했다가 불과 반년 만에 절반 가까이 급락하는 극심한 변동성을 겪었다. 인공지능(AI) 반도체 호황에 힘입어 상반기 가파른 오름세..",
+      "pub": "Wed, 30 Dec 2026 17:42:38 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
+    },
+    {
+      "title": "동학·서학개미 둘다 울린 '단종레'",
+      "link": "https://www.mk.co.kr/news/stock/12246299",
+      "desc": "올해 미국 증시에서 부진한 성과를 낸 상장지수펀드(ETF) 가운데 상당수가 단일종목 레버리지 상품인 것으로 나타났다. 국내에서도 지난 5월 상장된 이후 이들 ETF가 수익률 최하위..",
+      "pub": "Wed, 30 Dec 2026 17:42:38 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
+    },
+    {
+      "title": "\"사모펀드 투자 성패, AX 역량이 가를 것\"",
+      "link": "https://www.mk.co.kr/news/stock/12246292",
+      "desc": "향후 사모펀드(PEF)의 투자 성적이 인수한 기업을 인공지능(AI)으로 얼마나 바꿔 놓느냐에 따라 갈릴 것이라는 전망이 나왔다. 빚을 내 기업을 사들여 수익을 내던 방식이 한계에 ..",
+      "pub": "Wed, 30 Dec 2026 17:41:16 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
       "title": "[인사] KB손해보험",
@@ -381,42 +408,6 @@
       "cls": "yna"
     },
     {
-      "title": "삼전닉스, 폐장일 시총 53조 증발…2028년 실적 전망치도 줄하향",
-      "link": "https://www.hankyung.com/article/2026123018631",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:39:58 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "삼성·SK 中공장 장비 반입 허가 해 넘길 듯",
-      "link": "https://www.hankyung.com/article/2026123018601",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:39:56 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "CES서 성과급 투쟁한다는 삼성전자 DX부문 노조",
-      "link": "https://www.hankyung.com/article/2026123018611",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:39:35 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "양자컴주 상승 동력 이젠 기대 아닌 '매출'",
-      "link": "https://www.hankyung.com/article/2026123018691",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:38:32 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
       "title": "안양시, 평촌신도시 6개 구역 모두 특별정비구역 지정",
       "link": "https://www.yna.co.kr/view/AKR20261230160900061",
       "desc": "(안양=연합뉴스) 이우성 기자 = 경기 안양시는 올해 지정 신청이 접수된 평촌신도시 6개 구역(1만4천102호)을 모두 특별정비구역으로 지정해 ...",
@@ -424,33 +415,6 @@
       "src": "yna",
       "srcName": "연합뉴스",
       "cls": "yna"
-    },
-    {
-      "title": "'압도적 1위간 결합'이 문제라는 공정위",
-      "link": "https://www.hankyung.com/article/2026123019021",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:38:10 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "IMF 서슬에, 시중은행 13곳 간판 내려…4대 금융지주 체제로",
-      "link": "https://www.hankyung.com/article/2026123018721",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:37:13 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "1억 넣으면 329만원 챙긴다…발빠른 부자들 꽂힌 '이곳'",
-      "link": "https://www.hankyung.com/article/2026123018651",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:37:05 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
     },
     {
       "title": "한국가스공사 \"마셜제도 자회사에 9천196억원 출자\"",
@@ -462,15 +426,6 @@
       "cls": "yna"
     },
     {
-      "title": "수익률·보수 한눈에…'모두의펀드' 1월 1일 출시",
-      "link": "https://www.hankyung.com/article/2026123018681",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:35:30 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
       "title": "해양진흥공사 \"내년 해양산업에 3조6천억…선박조각투자 본격화\"",
       "link": "https://www.yna.co.kr/view/AKR20261230159300051",
       "desc": "(부산=연합뉴스) 이영재 기자 = 안병길 한국해양진흥공사 사장은 내년 3조6천억원 규모의 금융을 해양 산업에 공급하고, &apos;선박 조각 투자&apos;를 본...",
@@ -480,40 +435,13 @@
       "cls": "yna"
     },
     {
-      "title": "'1만피' 꿈꾸다 5000피로 마무리…올해 승자는 'AI·보안' 패자는 '방산·바이오'",
-      "link": "https://www.hankyung.com/article/202612301127i",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:32:12 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "ETF 하락률 1~7위가 하이닉스 단종레",
-      "link": "https://www.hankyung.com/article/2026123018431",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:31:39 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "\"삼전, 분기에 100兆 벌 줄 몰랐다\"",
-      "link": "https://www.hankyung.com/article/2026123018441",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:31:18 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "'요즈마 투자' 알파타우, 이스라엘서 '알파다트' 췌장암 치료용 판매 허가",
-      "link": "https://www.hankyung.com/article/2026123018136",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 17:24:36 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "“사모펀드 투자 성패, AX 역량이 가를 것”",
+      "link": "https://www.mk.co.kr/news/stock/12246186",
+      "desc": "이철민 VIG파트너스 대표 고금리·AI 시대 다가오며 빚내서 쉽게 벌던 시대 지나  AI로 불필요한 회의 줄이고 영업활동에 기업역량 집중 새 수익원 찾기에도 활용향후 사모펀드(PE..",
+      "pub": "Wed, 30 Dec 2026 17:28:00 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
       "title": "올해 ETF 순자산, '500조' 찍고 400조대로 마감…수익률은 0.34%",
@@ -588,6 +516,15 @@
       "cls": "yna"
     },
     {
+      "title": "펀드·ETF 수익률 한눈에 비교…한국펀드평가 ‘모두의 펀드’ 서비스 오픈",
+      "link": "https://www.mk.co.kr/news/stock/12246195",
+      "desc": "무료 펀드정보 서비스 내년 1월1일 정식 개시펀드평가회사인 한국펀드평가는 공모펀드와 상장지수펀드(ETF)의 수익률부터 위험도, 보수까지 한번에 비교할 수 있는 펀드 정보 서비스인 ..",
+      "pub": "Wed, 30 Dec 2026 17:06:31 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
+    },
+    {
       "title": "노동자 추락사하자 바지사장에게 처벌 떠넘긴 건설사회장 재판행",
       "link": "https://www.yna.co.kr/view/AKR20261230148000057",
       "desc": "(울산=연합뉴스) 김근주 기자 = 신축공사 현장에서 하청노동자가 추락해 사망하자 부하 직원을 속칭 &apos;바지사장&apos;으로 내세워 처벌을 피하려 한 건설...",
@@ -633,6 +570,15 @@
       "cls": "yna"
     },
     {
+      "title": "“비행기표 또 오르려나”…SAF 의무화에 항공업계, 고민커지는 이유",
+      "link": "https://www.mk.co.kr/news/business/12246184",
+      "desc": "폐식용유 활용한 SAF 혼합 의무화 일반 항공유값 4.2배…비용 부담↑ 팬데믹 때 적자에 중동전쟁 여파도 비싼 연료비에 비행기 표도 오르나폐식용유 등을 활용해 제조하는 지속가능항공..",
+      "pub": "Wed, 30 Dec 2026 16:53:38 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
+    },
+    {
       "title": "[인사] 우리금융캐피탈",
       "link": "https://www.yna.co.kr/view/AKR20261230150300002",
       "desc": "◇ 승진",
@@ -660,22 +606,76 @@
       "cls": "yna"
     },
     {
-      "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 30일)",
-      "link": "https://www.hankyung.com/article/202612301593i",
-      "desc": "",
-      "pub": "Wed, 30 Dec 2026 16:48:29 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "상승분 80% 반납 … 코스피의 한 해 [Visual]",
+      "link": "https://www.mk.co.kr/news/stock/12246090",
+      "desc": "사상 처음 9000선을 돌파했던 코스피가 5100선에서 올해 거래를 마쳤다. 지난해 말과 비교하면 20% 넘게 올랐지만 상반기 고점까지 쌓았던 상승분의 80%를 반납했다. 올해 초..",
+      "pub": "Wed, 30 Dec 2026 16:02:41 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "'지방이전 반대' 새마을금고 노조 시위에 행안부 면담 무산",
-      "link": "https://www.yna.co.kr/view/AKR20261230146300002",
-      "desc": "(서울=연합뉴스) 김지연 기자 = 행정안전부가 30일 새마을금고중앙회 측과 지방 이전 관련 면담을 진행하려 했다가 노조 시위로 일단 무산된 것으...",
-      "pub": "Wed, 30 Dec 2026 16:48:19 +0900",
-      "src": "yna",
-      "srcName": "연합뉴스",
-      "cls": "yna"
+      "title": "“배당받으려고 연말까지 버텼는데”…3년 새 연말 배당 종목 수 ‘반토막’",
+      "link": "https://www.mk.co.kr/news/stock/12246059",
+      "desc": "연말 배당주 549→283개로 감소 상장사 절반 배당절차 개선 채비 기관 매물 줄며 연말 배당락 충격 완화배당금을 받기 위해 연말까지 주식을 보유하던 투자 관행이 점차 옛말이 되고..",
+      "pub": "Wed, 30 Dec 2026 15:28:31 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
+    },
+    {
+      "title": "“이젠 AI로 돈 버는 기업에 베팅”…한 달 새 31% 뛴 ETF 눈길",
+      "link": "https://www.mk.co.kr/news/stock/12246051",
+      "desc": "KODEX 미국AI에이전트액티브 2주 수익률 13%…액티브 ETF 1위 앤트로픽·메타 비중 43% 달해인공지능(AI) 산업의 성장 동력이 인프라 확충에서 수익 창출로 이동하면서 A..",
+      "pub": "Wed, 30 Dec 2026 15:24:44 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
+    },
+    {
+      "title": "‘운용자산 100조’ 눈앞 NH아문디운용…‘마케팅 전문가’ 신용인 대표 선임",
+      "link": "https://www.mk.co.kr/news/stock/12246048",
+      "desc": "WM·연금 경험…금융 마케팅 전문가 운용 자산 2년 동안 약 59% 증가NH아문디(NH-Amundi)자산운용이 자산관리(WM)와 연금, 자산운용업을 두루 경험한 금융 마케팅 전문가..",
+      "pub": "Wed, 30 Dec 2026 15:19:59 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
+    },
+    {
+      "title": "NH아문디운용, 신용인 신임 대표 선임",
+      "link": "https://www.mk.co.kr/news/stock/12246038",
+      "desc": "NH아문디자산운용은 신용인 신임 대표이사를 선임했다고 30일 밝혔다. 신용인 신임 대표는 경상대학교에서 경제학을 전공하고, 1991년 농협중앙회에 입사해 31년간 기획·평가·마케팅..",
+      "pub": "Wed, 30 Dec 2026 15:15:39 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
+    },
+    {
+      "title": "DB증권, 최종천 WM 지원 총괄 선임… 각자대표 체제 추진",
+      "link": "https://www.mk.co.kr/news/stock/12245983",
+      "desc": "곽봉석 대표 영업·리스크관리 최 부사장 WM·지원 총괄 맡아DB증권이 최종천 전 DB자산운용 최고재무책임자(CFO)를 자산관리(WM)·지원 총괄(부사장)로 신규 선임했다고 30일 ..",
+      "pub": "Wed, 30 Dec 2026 14:23:37 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
+    },
+    {
+      "title": "한국거래소, 다음달 4일 ‘증권·파생상품시장 개장식’ 개최",
+      "link": "https://www.mk.co.kr/news/stock/12245955",
+      "desc": "한국거래소는 2027년도 증권·파생상품시장 개장식을 다음달 4일 개최한다. 30일 거래소에 따르면 개장식은 거래소 서울 사옥 마켓스퀘어 2층 종합홍보관에서 4일 오전 9시부터 10..",
+      "pub": "Wed, 30 Dec 2026 13:46:53 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
+    },
+    {
+      "title": "iM증권, 2027년 조직 개편…AI·디지털 역량 키우고 연금사업 강화",
+      "link": "https://www.mk.co.kr/news/stock/12245952",
+      "desc": "iM증권이 인공지능(AI)과 디지털 전환에 속도를 내고 연금사업 경쟁력을 높이기 위해 조직 개편에 나섰다. 디지털 업무를 총괄하는 조직을 신설하고 자산관리(WM)와 투자금융 조직을..",
+      "pub": "Wed, 30 Dec 2026 13:46:29 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     }
   ]
 }
