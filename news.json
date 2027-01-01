@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:04:39Z",
+  "updated": "2027-01-01T11:38:17Z",
   "count": 75,
   "articles": [
     {
@@ -10,6 +10,51 @@
       "src": "mk",
       "srcName": "매일경제",
       "cls": "mk"
+    },
+    {
+      "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
+      "link": "https://www.yna.co.kr/view/AKR20270101065500003",
+      "desc": "(서울=연합뉴스) 김윤구 기자 = 테슬라가 새해 첫날 국내에서 판매하는 전기차 모델Y와 모델3의 가격을 최대 170만원 인상했다.",
+      "pub": "Fri, 1 Jan 2027 19:48:43 +0900",
+      "src": "yna",
+      "srcName": "연합뉴스",
+      "cls": "yna"
+    },
+    {
+      "title": "[부고] 정남희(기획예산처 자산운용준비단장)씨 모친상",
+      "link": "https://www.yna.co.kr/view/AKR20270101062200002",
+      "desc": "▲ 김효례(향년 93세)씨 별세, 정남희(기획예산처 자산운용준비단장)·정준기·정선태·정용기씨 모친상, 장선희·이은신·한효나씨 시모상, 정희대씨 ...",
+      "pub": "Fri, 1 Jan 2027 18:48:47 +0900",
+      "src": "yna",
+      "srcName": "연합뉴스",
+      "cls": "yna"
+    },
+    {
+      "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+      "link": "https://www.yna.co.kr/view/AKR20270101046000011",
+      "desc": "■ 반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나",
+      "pub": "Fri, 1 Jan 2027 15:00:00 +0900",
+      "src": "yna",
+      "srcName": "연합뉴스",
+      "cls": "yna"
+    },
+    {
+      "title": "[시간들] '붉은 양'의 해 밝았다…어게인 1967년!",
+      "link": "https://www.yna.co.kr/view/AKR20270101045100546",
+      "desc": "(서울=연합뉴스) 김재현 선임기자 = 육십갑자(六十甲子)의 마흔네 번째 해인 2027년 정미년(丁未年)이 밝았습니다. 불을 뜻하는 &apos;정(丁)&apos;에...",
+      "pub": "Fri, 1 Jan 2027 14:04:31 +0900",
+      "src": "yna",
+      "srcName": "연합뉴스",
+      "cls": "yna"
+    },
+    {
+      "title": "정용진 회장, 트럼프 신년행사 참석…머스크·루비오 등 교류",
+      "link": "https://www.yna.co.kr/view/AKR20270101040400030",
+      "desc": "(서울=연합뉴스) 이상서 기자 = 정용진 신세계그룹 회장이 지난해 12월 31일(현지시간) 미국 플로리다주 마러라고에서 열린 도널드 트럼프 미국...",
+      "pub": "Fri, 1 Jan 2027 12:59:42 +0900",
+      "src": "yna",
+      "srcName": "연합뉴스",
+      "cls": "yna"
     },
     {
       "title": "작년 수출 1조2천억달러·세계 4위 반열…12월 역대 최대로 마감(종합2보)",
@@ -237,91 +282,316 @@
       "cls": "yna"
     },
     {
-      "title": "달러 11년만의 최대 강세…유로·엔 약세 속 원화는 반등",
-      "link": "https://www.yna.co.kr/view/AKR20270101015400009",
-      "desc": "(서울=연합뉴스) 정주호 기자 = 미국 달러화 가치가 작년 한해 9.3% 오르며 2015년 이후 가장 큰 폭으로 상승했다.",
-      "pub": "Fri, 1 Jan 2027 07:18:21 +0900",
-      "src": "yna",
-      "srcName": "연합뉴스",
-      "cls": "yna"
+      "title": "볼보코리아 딜러관리시스템 해킹…고객정보 유출 가능성",
+      "link": "https://www.hankyung.com/article/2027010153657",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 19:42:01 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
     },
     {
-      "title": "[뚫는AI 막는AI] ② 금융 '철통보안' 흔들…송금·결제도 안심 못해",
-      "link": "https://www.yna.co.kr/view/AKR20261230171700002",
-      "desc": "(서울=연합뉴스) 배영경 채새롬 강수련 기자 = 지난해 10월부터 은행·증권·보험·카드 등 금융권 전반에서 정보 유출 사고가 잇따르면서 인공지능...",
-      "pub": "Fri, 1 Jan 2027 07:13:02 +0900",
-      "src": "yna",
-      "srcName": "연합뉴스",
-      "cls": "yna"
+      "title": "새마을금고, 출자 1년 안 된 회원에 다시 주담대 내준다",
+      "link": "https://www.hankyung.com/article/202701015332i",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 19:12:05 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
     },
     {
-      "title": "중동 수주 급감하자 해외건설 수주 5년만에 최저",
-      "link": "https://www.yna.co.kr/view/AKR20261231147700003",
-      "desc": "(서울=연합뉴스) 오예진 기자 = 한국 기업의 해외 건설 수주에서 큰 몫을 차지하던 중동 수주가 급감하면서 지난해 해외건설 수주가 5년 만에 최...",
-      "pub": "Fri, 1 Jan 2027 07:05:01 +0900",
-      "src": "yna",
-      "srcName": "연합뉴스",
-      "cls": "yna"
+      "title": "테슬라, 모델3·Y 최대 170만원 인상…기본형은 동결",
+      "link": "https://www.hankyung.com/article/2027010153167",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 18:26:39 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
     },
     {
-      "title": "[해양수도 부산 1년] ② 해수부 기능 강화·기업 집적 등 과제 산적",
-      "link": "https://www.yna.co.kr/view/AKR20261230101300051",
-      "desc": "[※ 편집자 주 = 1996년 개청한 해양수산부가 정부 부처 중 30년 만에 처음 부산으로 단독 이전한 지 1년이 지났습니다. 해수부 이전 효과...",
-      "pub": "Fri, 1 Jan 2027 07:02:01 +0900",
-      "src": "yna",
-      "srcName": "연합뉴스",
-      "cls": "yna"
+      "title": "경제 공부도 습관처럼…새해 '더 루틴'이 찾아옵니다",
+      "link": "https://www.hankyung.com/article/202612314130i",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 18:12:09 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
     },
     {
-      "title": "[해양수도 부산 1년] ① 기업·사람 모이고 일자리 늘었다",
-      "link": "https://www.yna.co.kr/view/AKR20261230101200051",
-      "desc": "[※ 편집자 주 = 1996년 개청한 해양수산부가 정부 부처 중 30년 만에 처음 부산으로 단독 이전한 지 1년이 지났습니다. 해수부 이전 효과...",
-      "pub": "Fri, 1 Jan 2027 07:02:01 +0900",
-      "src": "yna",
-      "srcName": "연합뉴스",
-      "cls": "yna"
+      "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
+      "link": "https://www.hankyung.com/article/2027010152391",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 18:02:16 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
     },
     {
-      "title": "결별 요구한 동거녀 살해한 30대 긴급체포",
-      "link": "https://www.mk.co.kr/news/society/12247672",
-      "desc": "교제 폭력 이력은 없어동거녀를 흉기로 살해한 30대 남성이 경찰에 붙잡혔다. 경기 일산동부경찰서는 살인 혐의로 30대 남성 A씨를 붙잡아 조사 중이라고 1일 밝혔다. A씨는 지난달..",
-      "pub": "Fri, 01 Jan 2027 11:48:40 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
+      "title": "현금 없으면 기름도 못 넣는다…은행도 관공서도 '올스톱'",
+      "link": "https://www.hankyung.com/article/2027010152371",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 18:00:50 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
     },
     {
-      "title": "내일 결혼하는 MC몽, “없던 일로” 돌연 파혼설…알고 보니",
-      "link": "https://www.mk.co.kr/news/society/12247671",
-      "desc": "MC몽, SNS상 게시글에 “해킹 당했다”...결혼 이상 無래퍼 MC몽(47·본명 신동현)이 결혼식을 앞두고 불거진 파혼설을 부인하며 SNS 계정 해킹 피해를 주장했다. MC몽은 ..",
-      "pub": "Fri, 01 Jan 2027 11:34:49 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
+      "title": "공중제비 도는 로봇에 열광했는데…삼성·현대차 '파격 실험'",
+      "link": "https://www.hankyung.com/article/2027010152761",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 17:59:56 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
     },
     {
-      "title": "“이삭에서 나 광고 줬어요”…2800만뷰 알바생에 본사가 보낸 편지",
-      "link": "https://www.mk.co.kr/news/society/12247670",
-      "desc": "이삭토스트 아르바이트생 유튜버 ‘이순채’가 본사로부터 첫 유료 광고를 받았다. 제품을 홍보하는 일반적인 광고와 달리 전국 가맹점주와 아르바이트생, 물류기사, 고객 등에게 감사의 마..",
-      "pub": "Fri, 01 Jan 2027 11:33:58 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
+      "title": "드리블에 몸싸움까지…테슬라, 3세대 옵티머스 공개",
+      "link": "https://www.hankyung.com/article/2027010152771",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 17:58:15 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
     },
     {
-      "title": "“통일 동참” 시진핑 언급 이틀만에…라이칭더 “양안 서로 종속되지 않아”",
-      "link": "https://www.mk.co.kr/news/world/12247669",
-      "desc": "시진핑 중국 국가주석이 대만 주민들에게 ‘조국 통일’ 동참을 요청한 이튿날인 1일 라이칭더 대만 총통은 신년사에서 양안(중국과 대만)이 서로 종속되지 않는다며 시 주석의 언급에 동..",
-      "pub": "Fri, 01 Jan 2027 11:30:40 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
+      "title": "'AI 회의론' 일축한 K전력기기…빅테크 러브콜 지속",
+      "link": "https://www.hankyung.com/article/2027010152791",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 17:57:57 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
     },
     {
-      "title": "폴란드 “30년전 국경 내놓으란 러시아, 우크라 핵탄두부터 반환하라”",
-      "link": "https://www.mk.co.kr/news/world/12247668",
-      "desc": "러시아 외무장관 나토 억지 요구하자 부다페스트 양해각서 이전 복귀 응수 “회수 핵탄두 1800기 내놓는게 먼저”폴란드 외무장관이 러시아가 1994년으로 돌아가 우크라이나에 수천 기..",
-      "pub": "Fri, 01 Jan 2027 11:25:39 +09:00",
+      "title": "해외건설 수주 5년 만에 최저",
+      "link": "https://www.hankyung.com/article/2027010152781",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 17:57:43 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "최태원 \"상득익창의 지혜로 AI 플라이휠 성장 이어가자\"",
+      "link": "https://www.hankyung.com/article/2027010152801",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 17:57:26 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "\"AI 주도권 확보 위한 투자 지속\"",
+      "link": "https://www.hankyung.com/article/2027010152811",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 17:56:59 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "올해 전기차 사면 최대 193만원 더내야",
+      "link": "https://www.hankyung.com/article/2027010152821",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 17:56:37 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "행동주의 펀드 주총 반대율, 국민연금보다 낮았다",
+      "link": "https://www.hankyung.com/article/2027010152221",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 17:56:03 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "엄마·아빠 젊을 때나 쓰던 건데…2030 열광하더니 '불티'",
+      "link": "https://www.hankyung.com/article/2027010152741",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 17:47:20 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "트럼프 \"미국 내 공장 더 지으면 車 수입관세 10%로 낮춰주겠다\"",
+      "link": "https://www.hankyung.com/article/2027010152321",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 17:44:12 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "반도체 수출 3배 뛰더니…한국, 사상 첫 '세계 4위' 눈앞",
+      "link": "https://www.hankyung.com/article/2027010152331",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 17:43:19 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "작년 1조1931억달러…'수출 4강' 확실시",
+      "link": "https://www.hankyung.com/article/2027010152641",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 17:42:15 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "AI가 건너뛴 시간에, 인간은 가치를 새긴다",
+      "link": "https://www.hankyung.com/article/2027010152711",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 17:41:05 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "M7 성적표 열어보니...애플 24% 오를 때 엔비디아 28% 급락",
+      "link": "https://www.hankyung.com/article/202701014911i",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 17:24:23 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "\"화장품 숏폼 보다가 충동구매?\"…3월 한국 상륙에 '술렁'",
+      "link": "https://www.hankyung.com/article/2027010151771",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 17:13:43 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "1주에 한번은 '당근'…중고쇼핑에 푹 빠진 Z세대",
+      "link": "https://www.hankyung.com/article/2027010151781",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 17:12:52 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "투게더 한 통 1만원…새해 먹거리 '줄인상'",
+      "link": "https://www.hankyung.com/article/2027010151791",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 17:12:40 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "입장하는 데만 10시간?…한파에도 500명 줄 세운 '만두'",
+      "link": "https://www.hankyung.com/article/2027010151751",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 17:12:32 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "늘 버렸는데…돼지기름 한 병에 2만원",
+      "link": "https://www.hankyung.com/article/2027010151761",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 17:12:10 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "머스크도 택한 SSD…데이터센터 매출 18배 뛴 샌디스크의 다음 승부처 [김주완의 글로벌머니 X파일]",
+      "link": "https://www.hankyung.com/article/202701014679i",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 17:00:03 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의 돈 되는 데이터]",
+      "link": "https://www.hankyung.com/article/2026123130196",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 17:00:02 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "오늘의 프리미엄9 콘텐츠 다이제스트(1월 1일)",
+      "link": "https://www.hankyung.com/article/202701015116i",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 16:40:50 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "4000만원대 전기차 내놓더니 '불티'…1위 쏘렌토마저 제쳤다 [최수진의 모빌리티톡]",
+      "link": "https://www.hankyung.com/article/202612313740g",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 16:00:01 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "지난해 증시, 누가 가장 잘 맞췄나...'증시 족집게'가 본 올해 전망은",
+      "link": "https://www.hankyung.com/article/202701014872i",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 15:51:22 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "경제 성적표 '세계 2위'라는데…유독 싸늘한 30대의 속내 [신현보의 딥데이터]",
+      "link": "https://www.hankyung.com/article/202612313541H",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 15:30:02 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "새해 테슬라 사려던 사람들 어쩌나…\"작년에 살 걸\" 울상 [프라이스&]",
+      "link": "https://www.hankyung.com/article/202701015092i",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 15:28:12 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "한겨울 맨몸으로 7㎞ 달렸다…새해 첫날 2027명 몰린 대전",
+      "link": "https://www.hankyung.com/article/202701015085i",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 15:18:34 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "[단독] AI 회의론에도 K전력기기 수주 릴레이…노후망 교체·리쇼어링 업고 질주",
+      "link": "https://www.hankyung.com/article/202701015017i",
+      "desc": "",
+      "pub": "Fri, 01 Jan 2027 15:06:58 +0900",
+      "src": "hankyung",
+      "srcName": "한국경제",
+      "cls": "hankyung"
+    },
+    {
+      "title": "“코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까",
+      "link": "https://www.mk.co.kr/news/stock/12247696",
+      "desc": "코스피, 상반기 101% 폭등했지만 하반기 39% 급락 외국인 262조원 팔아치워…개인 126조 순매수 증권가 내년 코스피 4300~9000선 전망 반도체 초호황 지속·외국인 귀환..",
+      "pub": "Fri, 01 Jan 2027 14:08:15 +09:00",
       "src": "mk",
       "srcName": "매일경제",
       "cls": "mk"
@@ -336,24 +606,6 @@
       "cls": "hankyung"
     },
     {
-      "title": "긴축·AI 수익성에 갈린 월가…美 증시 전망 ‘극과 극’",
-      "link": "https://www.mk.co.kr/news/world/12247666",
-      "desc": "블룸버그, 월가 전문가 20명 조사 S&P500지수 전망 7000~9000 글로벌 금융위기 후 두 번째 큰 격차월스트리트 전략가들의 올해 말 미국 증시 전망이 크게 엇갈렸다. 기업..",
-      "pub": "Fri, 01 Jan 2027 11:16:47 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "난임시술 8500만원 쓰고 죄인처럼 살던 아내…알고보니 남편 문제였다",
-      "link": "https://www.mk.co.kr/news/society/12247665",
-      "desc": "英남성 41% “기본 정액검사만 받아” 여성에 난임 검사·시술 집중돼 부담 한국도 남성난임 10만명 돌파했지만 남성성 우려에 상담 꺼리고 지원적어“내 정자에는 문제가 없어.” 남성..",
-      "pub": "Fri, 01 Jan 2027 11:14:09 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
       "title": "'-30%' 엔비디아 곡소리 나는데…\"그래도 사라\"는 까닭",
       "link": "https://www.hankyung.com/article/2027010148677",
       "desc": "",
@@ -363,208 +615,10 @@
       "cls": "hankyung"
     },
     {
-      "title": "승부 앞에선 절대 물러서지 않아…목숨 걸고 싸우는 무서운 양띠죠",
-      "link": "https://www.mk.co.kr/news/sports/12247663",
-      "desc": "2027년 더 기대되는 양띠 골퍼 윤이나 인터뷰 2026시즌 LPGA 맹활약 2위 두차례 포함 톱10 7회 만족하는 순간 발전 멈춰 끊임없이 연구하고 연습 골프는 더치커피와 닮아 ..",
-      "pub": "Fri, 01 Jan 2027 11:09:44 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "“감히 헤어지자고?”…여고생 감금·폭행 30대男 구속 송치, 신체 불법 촬영도",
-      "link": "https://www.mk.co.kr/news/society/12247662",
-      "desc": "결별을 요구한 여고생을 차량에 가두고 때린 혐의(미성년자 약취·유인, 감금 등)로 A(30대)씨가 구속 송치됐다. 1일 충북 청주흥덕경찰서에 따르면 A씨는 지난달 15일 오후 11..",
-      "pub": "Fri, 01 Jan 2027 11:04:43 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "주식시장에서 발을 빼기 전에 점검할 것들",
-      "link": "https://www.hankyung.com/article/202612313137i",
-      "desc": "",
-      "pub": "Fri, 01 Jan 2027 11:00:02 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "강서구 염창동 삼성한마음 84.87㎡ 12억 3천만원… 최근 3년 신고가 [MAI부동산]",
-      "link": "https://www.mk.co.kr/news/realestate/12247657",
-      "desc": "MAI 부동산 2026년 12월 31일 국토부 실거래가 시스템에 신규 등록된 서울 강서구 염창동 삼성한마음 아파트 전용 84.87㎡가 12억 3천만원에 거래되며 최근 3년 신고가를..",
-      "pub": "Fri, 01 Jan 2027 10:49:28 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "구로구 온수힐스테이트 59.96㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
-      "link": "https://www.mk.co.kr/news/realestate/12247658",
-      "desc": "MAI 부동산 2026년 12월 31일 국토부 실거래가 시스템에 신규 등록된 서울 구로구 온수동 온수힐스테이트 전용 59.96㎡가 8억 2,000만 원에 거래되며 해당 면적 최근 ..",
-      "pub": "Fri, 01 Jan 2027 10:49:28 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "동작구 힐스테이트 상도 센트럴파크 118㎡ 22억 1천만원… 최근 3년 신고가 [MAI부동산]",
-      "link": "https://www.mk.co.kr/news/realestate/12247659",
-      "desc": "MAI 부동산 2026년 12월 31일 국토부 실거래가 시스템에 신규 등록된 서울 동작구 상도동 힐스테이트 상도 센트럴파크 전용 118.209㎡가 22억 1,000만 원에 거래되며..",
-      "pub": "Fri, 01 Jan 2027 10:49:28 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "강동구 천호롯데아파트 59.99㎡ 7억 6500만원… 최근 3년 신고가 [MAI부동산]",
-      "link": "https://www.mk.co.kr/news/realestate/12247660",
-      "desc": "MAI 부동산 2026년 12월 31일 국토부 실거래가 시스템에 신규 등록된 서울 강동구 천호동 천호롯데아파트 전용 59.99㎡가 7억 6,500만 원에 거래되며 동일 단지·동일 ..",
-      "pub": "Fri, 01 Jan 2027 10:49:28 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "중구 신당동파라다이스 59.9㎡ 9억 9900만원… 최근 3년 신고가 [MAI부동산]",
-      "link": "https://www.mk.co.kr/news/realestate/12247654",
-      "desc": "MAI 부동산 2026년 12월 31일 국토부 실거래가 시스템에 신규 등록된 서울 중구 신당동파라다이스 전용 59.9㎡ 거래가 9억 9,900만 원에 체결돼 최근 3년 신고가를 기..",
-      "pub": "Fri, 01 Jan 2027 10:49:18 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "노원구 태강아파트(아이파크) 49.6㎡ 7억 4750만원 최근 3년 신고가 [MAI부동산]",
-      "link": "https://www.mk.co.kr/news/realestate/12247656",
-      "desc": "MAI 부동산 2026년 12월 31일 국토부 실거래가 시스템에 신규 등록된 서울 노원구 공릉동 태강아파트(아이파크) 전용 49.6㎡ 거래가 7억 4,750만 원에 체결되며 동일 ..",
-      "pub": "Fri, 01 Jan 2027 10:49:18 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "노원구 삼익4단지아파트 39.6㎡ 4억 8천만원… 최근 3년 신고가 [MAI부동산]",
-      "link": "https://www.mk.co.kr/news/realestate/12247655",
-      "desc": "MAI 부동산 2026년 12월 31일 국토부 실거래가 시스템에 신규 등록된 서울 노원구 공릉동 삼익4단지아파트 전용 39.6㎡가 4억 8천만원에 거래되며 동일 면적 기준 최근 3..",
-      "pub": "Fri, 01 Jan 2027 10:49:18 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "강남구 압구정동 현대7차 69억원 거래… 서울 아파트 실거래가 [MAI부동산]",
-      "link": "https://www.mk.co.kr/news/realestate/12247653",
-      "desc": "MAI 부동산 2026년 12월 31일 국토부 실거래가 시스템에 신규 등록된 서울 아파트 거래 중 강남구 압구정동 현대7차(73~77,82,85동) 전용 157.36㎡가 69억원에..",
-      "pub": "Fri, 01 Jan 2027 10:49:18 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "익산서 둔기에 맞은 여성 1명 사망·1명 중상…용의자 불법체류 남성 숨진 채 발견",
-      "link": "https://www.mk.co.kr/news/society/12247652",
-      "desc": "전북 익산에서 외국인 여성 2명이 둔기에 맞아 이 가운데 1명이 숨지고 1명이 다치는 일이 발생했다. 1일 전북경찰청 등에 따르면 전날 오후 10시 40분쯤 익산시 신동 한 주택에..",
-      "pub": "Fri, 01 Jan 2027 10:49:10 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "BYD부터 지커까지…새해 더 거세질 중국차 파상공세",
-      "link": "https://www.mk.co.kr/news/business/12247651",
-      "desc": "지난해 수입차 41.2%, 중국산 BYD, 1~11월 366.1% 성장 프리미엄·하이브리드 시장 확대지난해 중국차가 국내 자동차 시장에서 약진했다. 중국에서 생산된 테슬라 차량을 ..",
-      "pub": "Fri, 01 Jan 2027 10:37:30 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "[영상] 인천공항서 ‘뻑뻑’…흡연 목격담 잇따르자 결국",
-      "link": "https://www.mk.co.kr/news/society/12247650",
-      "desc": "“나도 공항에서 흡연 목격”  SNS에 댓글 이어져 공항공사 “순찰 강화”금연 구역인 인천국제공항 터미널 내부에서 흡연 목격담이 잇따르자 공항 당국이 대책 마련에 고심하고 있다. ..",
-      "pub": "Fri, 01 Jan 2027 10:34:59 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "“또 광장시장이야?”…화장실 앞 배수구에 식재료 놓고 발로 ‘꾹꾹’",
-      "link": "https://www.mk.co.kr/news/society/12247649",
-      "desc": "서울 광장시장에서 식재료로 추정되는 내용물이 담긴 자루를 화장실 앞 배수구에 놓고 발로 밟는 모습이 포착돼 위생 논란이 일고 있다. 지난달 31일 JTBC ‘사건반장’이 공개한 제..",
-      "pub": "Fri, 01 Jan 2027 10:34:47 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "김민석 “曺 탄핵으로 헌정 질서 회복”…국민배당도 추진",
-      "link": "https://www.mk.co.kr/news/business/12247648",
-      "desc": "김민석 더불어민주당 대표가 2027년 새해 첫날 조희대 대법원장 탄핵을 통한 헌정 질서 회복과 반도체 초과 세수를 활용한 국민배당 추진 의지를 밝혔다. 김 대표는 1일 서울 여의도..",
-      "pub": "Fri, 01 Jan 2027 10:31:20 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "최태원 \"기회 맞물려 더 큰 성장 이끄는 AI 플라이휠 돌려야\"",
-      "link": "https://www.hankyung.com/article/2027010148217",
-      "desc": "",
-      "pub": "Fri, 01 Jan 2027 10:27:02 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "택시기사·목격자 때린 뒤 경찰까지 폭행한 40대…법원 형량 보니",
-      "link": "https://www.mk.co.kr/news/society/12247646",
-      "desc": "새벽에 아파트 앞에서 택시 기사를 폭행하고 이를 목격한 시민과 출동 경찰관에게까지 주먹을 휘두른 40대가 징역형의 집행유예를 선고받았다. 1일 연합뉴스에 따르면 대구지법 형사1단독..",
-      "pub": "Fri, 01 Jan 2027 10:23:53 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "장인화·현정은·신동빈…'붉은 양의 해' 이끌 재계 인사는",
-      "link": "https://www.hankyung.com/article/2027010147827",
-      "desc": "",
-      "pub": "Fri, 01 Jan 2027 10:19:28 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "“스마트폰 교체 계획 미뤄야겠네”…모바일 D램값 최대 21% 상승할 듯",
-      "link": "https://www.mk.co.kr/news/business/12247644",
-      "desc": "낸드 기반 UFS는 8% 하락 온디바이스 AI에 D램 축소도 난항 스마트폰 평균판매가 682달러 전망,  지난해 보다 16.5% 상승삼성전자가 모바일 D램 공급가격을 약 30% 올..",
-      "pub": "Fri, 01 Jan 2027 10:11:16 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "‘이재명 아들 군면제’ 이수정 “9분 만에 삭제한 글로 인생 박탈”",
-      "link": "https://www.mk.co.kr/news/politics/12247641",
-      "desc": "경기된 해임된 이수정…법적 대응 예고 “다시 강의실서 학생들 만나겠다”이수정 전 경기대 범죄심리학과 교수가 해임 처분에 반발하며 효력정지 가처분 신청과 해임무효확인 소송 등 법적 ..",
-      "pub": "Fri, 01 Jan 2027 10:01:42 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
       "title": "전력 부족에 '자가 발전' 나선 빅테크…달라지는 전력주 지형도",
       "link": "https://www.hankyung.com/article/202612313653i",
       "desc": "",
       "pub": "Fri, 01 Jan 2027 10:00:04 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "\"9900원 김 옆에 4000만원 위스키\"…극과 극 소비 풍경 [2026 트렌드워치④]",
-      "link": "https://www.hankyung.com/article/202612302282i",
-      "desc": "",
-      "pub": "Fri, 01 Jan 2027 10:00:02 +0900",
       "src": "hankyung",
       "srcName": "한국경제",
       "cls": "hankyung"
@@ -579,51 +633,6 @@
       "cls": "hankyung"
     },
     {
-      "title": "산타 없이 끝난 2026년 뉴욕증시…3대 지수 나흘째↓ [뉴욕증시]",
-      "link": "https://www.mk.co.kr/news/world/12247640",
-      "desc": "나스닥 0.96%·S&P500 0.9% 하락 AI 투자 우려에 유가·국채금리 올라구리 관세까지 “2026년 악재 축소판”뉴욕증시가 2026년 마지막 거래일에도 하락 마감했다. 여전..",
-      "pub": "Fri, 01 Jan 2027 09:57:22 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "반도체 날개 단 韓 수출…세계 4위 유력",
-      "link": "https://www.mk.co.kr/news/economy/12247637",
-      "desc": "지난해 한국 수출이 반도체 초호황에 힘입어 1조2000억달러에 육박하며 사상 최대 실적을 기록했다. 세계 수출 순위도 사상 처음으로 4위에 오를 전망이다. 산업통상부가 1일 발표한..",
-      "pub": "Fri, 01 Jan 2027 09:40:49 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "‘피 묻은 돈’ 행사 비난에 비 “순수 민간 주최” 반박",
-      "link": "https://www.mk.co.kr/news/society/12247636",
-      "desc": "가수 겸 배우 비(44, 본명 정지훈)가 미얀마 새해맞이 공연 강행 논란에 휩싸인 가운데 소속사가 해명에 나섰다. 레인컴퍼니는 1일 공식 입장문을 통해 “어제(12월 31일) 양곤..",
-      "pub": "Fri, 01 Jan 2027 09:36:48 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "“미국에 인재 다 뺏긴다”…美 박사 한국인 70% 잔류 원해",
-      "link": "https://www.mk.co.kr/news/society/12247635",
-      "desc": "미국에서 박사학위를 받은 한국인 연구자 10명 중 7명은 미국에 계속 머물기를 희망하는 것으로 나타났다. 정부가 해외 우수 인재의 복귀를 추진하고 있지만 한국 연구자들의 미국 잔류..",
-      "pub": "Fri, 01 Jan 2027 09:33:37 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
-      "title": "“왜 나만 당첨 안 되나”…매주 찾던 복권방에 시너 뿌린 50대",
-      "link": "https://www.mk.co.kr/news/society/12247634",
-      "desc": "매주 로또를 구매하던 복권방에서 자신만 당첨되지 않는다는 이유로 시너를 뿌리고 난동을 부린 50대 남성이 경찰에 붙잡혔다. 1일 경기 남양주남부경찰서에 따르면 현주건조물방화예비 혐..",
-      "pub": "Fri, 01 Jan 2027 09:31:27 +09:00",
-      "src": "mk",
-      "srcName": "매일경제",
-      "cls": "mk"
-    },
-    {
       "title": "'한 달만에 50%' 지금이라도 보안주 올라탈까?… 전문가들의 답변은",
       "link": "https://www.hankyung.com/article/202612313048i",
       "desc": "",
@@ -633,46 +642,37 @@
       "cls": "hankyung"
     },
     {
-      "title": "[속보] 작년 무역수지 역대 최대…4048억달러 흑자",
-      "link": "https://www.hankyung.com/article/2027010147377",
+      "title": "\"본전만 와도 좋겠다\"…삼전 개미들 주목할 '반등 카드' [강경주의 테크X]",
+      "link": "https://www.hankyung.com/article/2026123134566",
       "desc": "",
-      "pub": "Fri, 01 Jan 2027 09:07:20 +0900",
+      "pub": "Fri, 01 Jan 2027 09:00:07 +0900",
       "src": "hankyung",
       "srcName": "한국경제",
       "cls": "hankyung"
     },
     {
-      "title": "[속보] 12월 반도체 수출 745억달러…월간 첫 700달러 돌파",
-      "link": "https://www.hankyung.com/article/2027010147367",
+      "title": "CES 개막·美 고용보고서·삼성전자 실적 주목 [다음주 주요변수 미리보기]",
+      "link": "https://www.hankyung.com/article/202612313947i",
       "desc": "",
-      "pub": "Fri, 01 Jan 2027 09:06:41 +0900",
+      "pub": "Fri, 01 Jan 2027 09:00:02 +0900",
       "src": "hankyung",
       "srcName": "한국경제",
       "cls": "hankyung"
     },
     {
-      "title": "[속보] 작년 반도체 수출 5342억달러로 208%↑…역대 최대",
-      "link": "https://www.hankyung.com/article/2027010147347",
-      "desc": "",
-      "pub": "Fri, 01 Jan 2027 09:05:59 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
+      "title": "中 저가공세 끝 보이나…사흘새 36% 급등한 이 종목 [이주의 Bull기둥]",
+      "link": "https://www.mk.co.kr/news/stock/12247622",
+      "desc": "HD현대에너지솔루션 코스피 상승률 1위 태양광 종목들 ‘동반 질주’ 中 상반기 태양광 모듈 생산량 35% ‘뚝’ 보급 확대도 호재...목표가 12만8000원올해 마지막 주 국내 증..",
+      "pub": "Fri, 01 Jan 2027 08:59:31 +09:00",
+      "src": "mk",
+      "srcName": "매일경제",
+      "cls": "mk"
     },
     {
-      "title": "[속보] 12월 수출 1413억달러로 월 기준 최대…103.5%↑",
-      "link": "https://www.hankyung.com/article/2027010147257",
+      "title": "트럼프가 망친 마지막 날…\"다리오 황제\" 앤트로픽 6% 폭락 [김현석의 월스트리트나우]",
+      "link": "https://www.hankyung.com/article/202701014666i",
       "desc": "",
-      "pub": "Fri, 01 Jan 2027 09:01:56 +0900",
-      "src": "hankyung",
-      "srcName": "한국경제",
-      "cls": "hankyung"
-    },
-    {
-      "title": "작년 수출 1조1931억달러로 68% 증가…사상 최대",
-      "link": "https://www.hankyung.com/article/2027010147237",
-      "desc": "",
-      "pub": "Fri, 01 Jan 2027 09:01:09 +0900",
+      "pub": "Fri, 01 Jan 2027 08:42:43 +0900",
       "src": "hankyung",
       "srcName": "한국경제",
       "cls": "hankyung"
